@@ -41,3 +41,9 @@ public class Soal3 {
         System.out.println("Total pendapatan : Rp" + totalPendapatan);
     }
 }
+
+// output
+Motor 1 (1 jam) : Rp3000
+Motor 2 (4 jam) : Rp9000
+Motor 3 (10 jam) : Rp15000
+Total pendapatan : Rp27000

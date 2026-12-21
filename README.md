@@ -1,2 +1,2 @@
-# PBOL_PenambahanNilai_251402110_MuhammadIzyanRoshan
+# PPBOL Penambahan Nilai
 Tugas Penambahan Nilai Praktikum PBOL

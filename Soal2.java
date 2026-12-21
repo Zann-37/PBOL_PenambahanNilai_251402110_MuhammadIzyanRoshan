@@ -43,3 +43,9 @@ public class Soal2 {
         System.out.println("Status : " + status);
     }
 }
+
+// output
+Rata-rata : 76.0
+Nilai tertinggi: 90
+Nilai terendah : 60
+Status : Lulus

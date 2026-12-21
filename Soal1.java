@@ -45,3 +45,10 @@ public class Soal1 {
         input.close();
     }
 }
+
+// output
+Jumlah kopi : 3
+Jumlah teh : 2
+Total harga : Rp21000
+Diskon : Rp0
+Total bayar : Rp21000

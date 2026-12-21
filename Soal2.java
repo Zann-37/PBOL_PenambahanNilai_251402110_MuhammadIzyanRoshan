@@ -29,7 +29,7 @@ public class Soal2 {
         double rataRata = (double) jumlah / nilai.length;
 
         String status;
-        // jika rata-rata minimal 70, Andi Lulus. Jika tidak, Remedial
+        // jika rata-rata minimal 70, Andi Lulus. kalau tidak, Remedial
         if (rataRata >= BATAS_LULUS) {
             status = "Lulus";
         } else {
